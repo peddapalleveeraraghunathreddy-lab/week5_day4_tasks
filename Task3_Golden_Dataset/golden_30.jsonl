@@ -1,0 +1,30 @@
+{"question": "How many paid annual leave days does a full-time employee receive each calendar year?", "ground_truth": "A full-time employee receives 20 paid annual leave days per calendar year.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "How far in advance should a normal annual leave request be submitted?", "ground_truth": "It should be submitted at least five working days before the planned leave.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "How many unused annual leave days can be carried into the next year?", "ground_truth": "Up to five unused annual leave days may be carried forward, subject to manager approval.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "How many paid sick leave days are available each calendar year?", "ground_truth": "Employees receive 12 paid sick leave days per calendar year.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "When is a medical certificate required for sick leave?", "ground_truth": "A medical certificate is required when sick leave lasts more than two consecutive working days.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "Can unused sick leave be converted into cash?", "ground_truth": "No. Sick leave cannot be converted into cash at the end of the year.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "Who publishes the public holiday calendar and when?", "ground_truth": "Human Resources publishes the annual holiday calendar at the beginning of each calendar year.", "source": "HR_Policies.pdf", "page": 1}
+{"question": "What is the maximum number of work-from-home days allowed each week?", "ground_truth": "Eligible employees may work from home for up to two days per week.", "source": "Remote_Work_Policy.pdf", "page": 1}
+{"question": "Whose approval is needed before an employee works remotely?", "ground_truth": "Prior approval from the employee's reporting manager is required.", "source": "Remote_Work_Policy.pdf", "page": 1}
+{"question": "What is the fixed monthly internet reimbursement amount for remote employees?", "ground_truth": "I don't know", "source": "Remote_Work_Policy.pdf", "page": 1}
+{"question": "What are the standard office days and working hours?", "ground_truth": "The standard schedule is Monday to Friday, from 9:00 AM to 6:00 PM.", "source": "Remote_Work_Policy.pdf", "page": 1}
+{"question": "How long is the probation period for new employees?", "ground_truth": "The probation period is six months.", "source": "Employment_and_Benefits.pdf", "page": 1}
+{"question": "At what age is the standard retirement age?", "ground_truth": "The standard retirement age is 60 years.", "source": "Employment_and_Benefits.pdf", "page": 1}
+{"question": "On which exact dates are the two annual performance reviews conducted?", "ground_truth": "I don't know", "source": "Employment_and_Benefits.pdf", "page": 1}
+{"question": "What is the company's guaranteed annual bonus amount?", "ground_truth": "I don't know", "source": "Employment_and_Benefits.pdf", "page": 1}
+{"question": "Which department does employee E001 work in?", "ground_truth": "Employee E001 works in the Engineering department.", "source": "Employee_Records.csv", "page": null}
+{"question": "Where is employee E004 based?", "ground_truth": "Employee E004 is based in Bengaluru.", "source": "Employee_Records.csv", "page": null}
+{"question": "What is the employment type of employee E003?", "ground_truth": "Employee E003 is a Contract employee.", "source": "Employee_Records.csv", "page": null}
+{"question": "Who is the manager of employee E005?", "ground_truth": "The manager of employee E005 is Karan Shah.", "source": "Employee_Records.csv", "page": null}
+{"question": "What is the annual salary recorded for employee E008?", "ground_truth": "Employee E008 has an annual salary of INR 1,100,000.", "source": "Employee_Records.csv", "page": null}
+{"question": "How many employees in the CSV are listed in Hyderabad?", "ground_truth": "Three employees are listed in Hyderabad: E001, E003, and E007.", "source": "Employee_Records.csv", "page": null}
+{"question": "Which employee is listed as part-time, and which department do they belong to?", "ground_truth": "Employee E006 is listed as part-time and belongs to the Marketing department.", "source": "Employee_Records.csv", "page": null}
+{"question": "What is employee E002's date of birth?", "ground_truth": "I don't know", "source": "Employee_Records.csv", "page": null}
+{"question": "Which department is employee E101 assigned to?", "ground_truth": "Employee E101 is assigned to the Engineering department.", "source": "company_database.sql (employees JOIN departments)", "page": null}
+{"question": "What job title is recorded for employee E103?", "ground_truth": "Employee E103 is a Financial Analyst.", "source": "company_database.sql (employees)", "page": null}
+{"question": "Which active employees are based in Hyderabad?", "ground_truth": "The active employees based in Hyderabad are Aarav Kumar (E101) and Ishaan Reddy (E103).", "source": "company_database.sql (employees)", "page": null}
+{"question": "What is the status of order 5002?", "ground_truth": "Order 5002 is Processing.", "source": "company_database.sql (orders)", "page": null}
+{"question": "What is the total amount of order 5001?", "ground_truth": "The total amount of order 5001 is INR 12,500.00.", "source": "company_database.sql (orders)", "page": null}
+{"question": "How many employees are marked Active in the SQL employee table?", "ground_truth": "Five employees are marked Active.", "source": "company_database.sql (employees)", "page": null}
+{"question": "What is the delivery address for order 5001?", "ground_truth": "I don't know", "source": "company_database.sql (orders)", "page": null}

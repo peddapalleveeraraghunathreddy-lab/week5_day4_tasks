@@ -1,0 +1,6 @@
+ragas==0.2.15
+langchain-ollama
+langchain-core
+pypdf
+numpy
+datasets

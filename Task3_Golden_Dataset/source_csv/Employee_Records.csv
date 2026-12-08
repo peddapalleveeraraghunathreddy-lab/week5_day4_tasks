@@ -1,0 +1,9 @@
+employee_id,department,location,employment_type,annual_salary_inr,manager
+E001,Engineering,Hyderabad,Full-time,1200000,Maya Rao
+E002,Human Resources,Chennai,Full-time,900000,Arjun Mehta
+E003,Finance,Hyderabad,Contract,720000,Neha Iyer
+E004,Engineering,Bengaluru,Full-time,1500000,Maya Rao
+E005,Sales,Pune,Full-time,840000,Karan Shah
+E006,Marketing,Chennai,Part-time,480000,Divya Nair
+E007,IT Support,Hyderabad,Full-time,780000,Rohit Das
+E008,Finance,Mumbai,Full-time,1100000,Neha Iyer
